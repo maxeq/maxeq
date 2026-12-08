@@ -22,4 +22,4 @@ I build the full trust pipeline for **biometric identity** — from the ECG sign
 
 **Stack:** TypeScript · Python · Node.js · Next.js · ONNX / TensorFlow · secp256k1 · OIDC/SAML · Azure · Docker
 
-🔗 [diligentify.com](https://diligentify.com) · [Portfolio](https://portfolio-maxeqs-projects.vercel.app) · [LinkedIn](https://www.linkedin.com/in/maksims-volo%C5%A1%C4%8Duks-13152656/)
+🔗 [diligentify.vercel.app](https://diligentify.vercel.app) · [Portfolio](https://portfolio-maxeqs-projects.vercel.app) · [LinkedIn](https://www.linkedin.com/in/maksims-volo%C5%A1%C4%8Duks-13152656/)
