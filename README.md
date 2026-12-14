@@ -23,7 +23,6 @@ Six years of production TypeScript: Node.js and PostgreSQL on the backend, React
 | [diligentify-case-study](https://github.com/maxeq/diligentify-case-study) | Case study: real-time SaaS with WebSockets, pgvector and Stripe |
 | [king-cat-feeder](https://github.com/maxeq/king-cat-feeder) | ESP32-S3 feeder firmware: ports & adapters, host tests, signed OTA |
 | [heart-lamp-firmware](https://github.com/maxeq/heart-lamp-firmware) | Sound-reactive LED lamp: ESP32-S3, on-board Wi-Fi control page, clap detection |
-| [datatable](https://github.com/maxeq/datatable) | Published React data table, npm `@maxeq-ui/datatable` |
 | [polyphase-resample](https://github.com/maxeq/polyphase-resample) | Bit-exact polyphase resampler in JS, matches scipy to float64 |
 | [onnx-confidence-calibration](https://github.com/maxeq/onnx-confidence-calibration) | Score calibration baked into an ONNX graph |
 
