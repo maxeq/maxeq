@@ -14,7 +14,7 @@ Six years of production TypeScript: Node.js and PostgreSQL on the backend, React
 **Hardware side projects**
 
 - **King cat feeder:** ESP32-S3 firmware in C++: doses by weight, opens the door for one cat; event-driven, host-tested state machine, signed OTA.
-- **Lumé LED lamp:** 3D-printed lamp with addressable LEDs on an ESP32, controlled from the phone over its own Wi-Fi, plus a Next.js landing page: [heart-lamp.vercel.app](https://heart-lamp.vercel.app).
+- **Heart lamp:** 3D-printed, double-sided LED heart that reacts to claps and music. 100 WS2812B LEDs on a XIAO ESP32-S3 Sense; no app, no cloud: the lamp runs its own Wi-Fi and serves a control page with 32 effects, painting and saved slots. [Firmware](https://github.com/maxeq/heart-lamp-firmware) · [3D model on MakerWorld](https://makerworld.com/en/models/3814163-sound-reactive-heart-lamp-magnetic-faces-esp32) · [site](https://heart-lamp.vercel.app)
 - **Security bracelet** (in progress): a wrist FIDO2/passkey key with an e-ink screen and a button to confirm. Early prototype.
 
 ### Public repos
@@ -22,6 +22,7 @@ Six years of production TypeScript: Node.js and PostgreSQL on the backend, React
 |---|---|
 | [diligentify-case-study](https://github.com/maxeq/diligentify-case-study) | Case study: real-time SaaS with WebSockets, pgvector and Stripe |
 | [king-cat-feeder](https://github.com/maxeq/king-cat-feeder) | ESP32-S3 feeder firmware: ports & adapters, host tests, signed OTA |
+| [heart-lamp-firmware](https://github.com/maxeq/heart-lamp-firmware) | Sound-reactive LED lamp: ESP32-S3, on-board Wi-Fi control page, clap detection |
 | [datatable](https://github.com/maxeq/datatable) | Published React data table, npm `@maxeq-ui/datatable` |
 | [polyphase-resample](https://github.com/maxeq/polyphase-resample) | Bit-exact polyphase resampler in JS, matches scipy to float64 |
 | [onnx-confidence-calibration](https://github.com/maxeq/onnx-confidence-calibration) | Score calibration baked into an ONNX graph |
